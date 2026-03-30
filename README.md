@@ -200,6 +200,10 @@ If the package is published to the public npm registry:
 npx @ddukbg/github-enterprise-mcp --token=your_github_token --github-enterprise-url=https://github.your-company.com/api/v3
 ```
 
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/ddukbg-github-enterprise-mcp).
+
 ## Integration with AI Tools
 
 ### Claude Desktop
